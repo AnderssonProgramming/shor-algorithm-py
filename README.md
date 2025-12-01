@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # 🔐 Shor's Algorithm Workshop
 
 <div align="center">
@@ -278,6 +277,3 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 Made with ❤️ and quantum superposition
 
 </div>
-=======
-# shor-algorithm-py
->>>>>>> 838c678bd32e0576a529ff87d12faa711f391d36
