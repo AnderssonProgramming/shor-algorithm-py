@@ -1,0 +1,8 @@
+
+Taller de Algoritmo de Shor
+
+Realice el taller en Jupyter.
+
+Entregables
+
+1. Repositorio de github y documento de jupyter desarrollado.
